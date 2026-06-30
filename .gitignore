@@ -1,0 +1,44 @@
+# Virtual Environment
+venv/
+venv311/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Logs
+*.log
+nohup.out
+forecast.log
+backend.log
+forecast_pipeline.log
+
+# Node
+frontend/node_modules/
+
+# Python Source
+Python-3.13.3/
+Python-3.13.3.tgz
+
+# DSS & CSV Projects
+backend/dss_file_to_csv/
+backend/DAT to csv/
+
+# DSS Files
+*.dss
+
+# CSV Files
+*.csv
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# IDE
+.vscode/
+.idea/

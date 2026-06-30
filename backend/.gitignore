@@ -1,0 +1,30 @@
+# Python build files
+Python-3.13.3/
+Python-3.13.3.tgz
+
+# Python virtual environments
+venv/
+venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Node modules
+frontend/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
